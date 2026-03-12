@@ -1,0 +1,466 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio\\projek\\LMS_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\pengembaliancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\pengembaliancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\peminjamancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\peminjamancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\anggota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\anggota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\peminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\peminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\peminjamandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\peminjamandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\pengembalian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\pengembalian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\pengembaliandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\pengembaliandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\buku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\buku.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\penerbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\penerbit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\anggotacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\anggotacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\detailpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\detailpeminjaman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\penerbitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\penerbitcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\bukucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\bukucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\anggotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\anggotadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\kategoridto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\kategoridto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\penerbitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\penerbitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|d:\\visual studio\\projek\\lms_api\\lms_api\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{353B2009-C57D-43D8-9246-49DFFF7DAEAA}|LMS_API\\LMS_API.csproj|solutionrelative:lms_api\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PeminjamanDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PeminjamanDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\PeminjamanDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PeminjamanDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\PeminjamanDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T03:01:49.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Kategori.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Kategori.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Kategori.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Kategori.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Kategori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:14:44.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Program.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Program.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Program.cs",
+              "RelativeToolTip": "LMS_API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:08:08.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PengembalianController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PengembalianController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\PengembalianController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PengembalianController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\PengembalianController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:56:35.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeminjamanController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PeminjamanController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\PeminjamanController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PeminjamanController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\PeminjamanController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:31:03.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\User.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\User.cs",
+              "RelativeToolTip": "LMS_API\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:13:48.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\appsettings.json",
+              "RelativeDocumentMoniker": "LMS_API\\appsettings.json",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\appsettings.json",
+              "RelativeToolTip": "LMS_API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-11T03:21:54.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "LMS_API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:39:18.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Anggota.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Anggota.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Anggota.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Anggota.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Anggota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:14:03.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Peminjaman.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Peminjaman.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Peminjaman.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Peminjaman.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Peminjaman.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:15:17.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Penerbit.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Penerbit.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Penerbit.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Penerbit.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Penerbit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:14:28.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PengembalianDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PengembalianDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\PengembalianDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PengembalianDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\PengembalianDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:24:50.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pengembalian.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Pengembalian.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Pengembalian.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Pengembalian.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Pengembalian.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T02:17:54.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Buku.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Buku.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Buku.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Buku.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Buku.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T01:12:47.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "KategoriController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\KategoriController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\KategoriController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\KategoriController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\KategoriController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAEBVwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T01:42:11.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnggotaController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\AnggotaController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\AnggotaController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\AnggotaController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\AnggotaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:41:18.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DetailPeminjaman.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\DetailPeminjaman.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\DetailPeminjaman.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\DetailPeminjaman.cs",
+              "RelativeToolTip": "LMS_API\\Models\\DetailPeminjaman.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:15:30.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T02:59:20.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BukuController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\BukuController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\BukuController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\BukuController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\BukuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:22:28.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Models\\Role.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Models\\Role.cs",
+              "RelativeToolTip": "LMS_API\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:10:53.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "PenerbitController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PenerbitController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\PenerbitController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\PenerbitController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\PenerbitController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAEBVwGoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T03:59:55.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "LMS_API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T01:31:41.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "KategoriDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\KategoriDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\KategoriDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\KategoriDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\KategoriDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:23:17.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AnggotaDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\AnggotaDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\AnggotaDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\AnggotaDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\AnggotaDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T05:44:05.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\UserDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\UserDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\UserDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T02:17:17.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PenerbitDto.cs",
+              "DocumentMoniker": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PenerbitDto.cs",
+              "RelativeDocumentMoniker": "LMS_API\\Dto\\PenerbitDto.cs",
+              "ToolTip": "D:\\Visual Studio\\projek\\LMS_API\\LMS_API\\Dto\\PenerbitDto.cs",
+              "RelativeToolTip": "LMS_API\\Dto\\PenerbitDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:08:55.716Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
